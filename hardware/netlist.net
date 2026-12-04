@@ -1,0 +1,2417 @@
+PROTEL NETLIST 2.0
+[
+DESIGNATOR
+U3
+FOOTPRINT
+COMM-SMD_ESP32-H2-MINI
+PARTTYPE
+ESP32-H2-MINI-1-N4
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+ESP32-H2-MINI-1-N4
+Designator
+U3
+Origin Footprint
+WIFIM-SMD_61P-L16.6-W13.2-P0.80-ESP32-C6-MINI-1-N4
+Unique ID
+UNIQUEU2
+Device
+ESP32-H2-MINI-1-N4
+Name
+ESP32-H2-MINI-1-N4
+Supplier
+LCSC
+Supplier Part
+C18203134
+Manufacturer
+ESPRESSIF(乐鑫)
+Manufacturer Part
+ESP32-H2-MINI-1-N4
+JLCPCB Part Class
+Extended Part
+Contributor
+lcsc
+spicePre
+U
+spiceSymbolName
+ESP32-H2-MINI-1-N4
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Description
+
+
+*
+]
+[
+DESIGNATOR
+R1
+FOOTPRINT
+R060310K
+PARTTYPE
+0603WAF1002T5E
+DESCRIPTION
+Type:Thick Film Resistor Resistance:10kΩ Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R1
+Symbol
+0603WAF1002T5E
+Name
+10kΩ
+Device
+0603WAF1002T5E
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+UNIQUER31
+LCSC Part Name
+厚膜电阻 10kΩ ±1% 100mW
+Supplier Part
+C25804
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0603WAF1002T5E
+Supplier Footprint
+0603
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/0603WAF1002T5E/26547.html
+Supplier
+LCSC
+3D Model Title
+R0603
+Type
+Thick Film Resistor
+Value
+10kΩ
+Tolerance
+±1%
+Power(Watts)
+100mW
+Voltage-Supply(Max)
+75V
+Temperature Coefficient
+±100ppm/℃
+Operating Temperature
+-55℃~+155℃
+Description
+Type:Thick Film Resistor Resistance:10kΩ Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃
+
+*
+]
+[
+DESIGNATOR
+R2
+FOOTPRINT
+R060310K
+PARTTYPE
+0603WAF1002T5E
+DESCRIPTION
+Type:Thick Film Resistor Resistance:10kΩ Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R2
+Symbol
+0603WAF1002T5E
+Name
+10kΩ
+Device
+0603WAF1002T5E
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+UNIQUER32
+LCSC Part Name
+厚膜电阻 10kΩ ±1% 100mW
+Supplier Part
+C25804
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0603WAF1002T5E
+Supplier Footprint
+0603
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/0603WAF1002T5E/26547.html
+Supplier
+LCSC
+3D Model Title
+R0603
+Type
+Thick Film Resistor
+Value
+10kΩ
+Tolerance
+±1%
+Power(Watts)
+100mW
+Voltage-Supply(Max)
+75V
+Temperature Coefficient
+±100ppm/℃
+Operating Temperature
+-55℃~+155℃
+Description
+Type:Thick Film Resistor Resistance:10kΩ Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃
+
+*
+]
+[
+DESIGNATOR
+C1
+FOOTPRINT
+C0603
+PARTTYPE
+0603B104K500NT_C30926
+DESCRIPTION
+Capacitance:100nF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+0603B104K500NT
+Designator
+C1
+Name
+100nF
+Device
+0603B104K500NT_C30926
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+gge1
+LCSC Part Name
+100nF ±10% 50V
+Supplier Part
+C30926
+Manufacturer
+FH(风华)
+Manufacturer Part
+0603B104K500NT
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/0603B104K500NT/31683.html
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+100nF
+Tolerance
+±10%
+Voltage Rating
+50V
+Temperature Coefficient
+X7R
+Description
+Capacitance:100nF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R
+
+*
+]
+[
+DESIGNATOR
+R20
+FOOTPRINT
+R060310K
+PARTTYPE
+0603WAF1002T5E
+DESCRIPTION
+Type:Thick Film Resistor Resistance:10kΩ Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R20
+Symbol
+0603WAF1002T5E
+Name
+10kΩ
+Device
+0603WAF1002T5E
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+UNIQUER32_1
+LCSC Part Name
+厚膜电阻 10kΩ ±1% 100mW
+Supplier Part
+C25804
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0603WAF1002T5E
+Supplier Footprint
+0603
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/0603WAF1002T5E/26547.html
+Supplier
+LCSC
+3D Model Title
+R0603
+Type
+Thick Film Resistor
+Value
+10kΩ
+Tolerance
+±1%
+Power(Watts)
+100mW
+Voltage-Supply(Max)
+75V
+Temperature Coefficient
+±100ppm/℃
+Operating Temperature
+-55℃~+155℃
+Description
+Type:Thick Film Resistor Resistance:10kΩ Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃
+
+*
+]
+[
+DESIGNATOR
+R21
+FOOTPRINT
+R06031K
+PARTTYPE
+RC0603FR-071KL
+DESCRIPTION
+Type:Thick Film Resistor Resistance:1kΩ Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+RC0603FR-071KL
+Designator
+R21
+Name
+1kΩ
+Device
+RC0603FR-071KL
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+UNIQUER18_2
+LCSC Part Name
+厚膜电阻 1kΩ ±1% 100mW
+Supplier Part
+C22548
+Manufacturer
+YAGEO(国巨)
+Manufacturer Part
+RC0603FR-071KL
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/RC0603FR-071KL/23274.html
+Supplier
+LCSC
+3D Model Title
+R0603
+Type
+Thick Film Resistor
+Value
+1kΩ
+Tolerance
+±1%
+Power(Watts)
+100mW
+Voltage-Supply(Max)
+75V
+Temperature Coefficient
+±100ppm/℃
+Operating Temperature
+-55℃~+155℃
+Description
+Type:Thick Film Resistor Resistance:1kΩ Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃
+
+*
+]
+[
+DESIGNATOR
+C4
+FOOTPRINT
+C0603
+PARTTYPE
+CL10A105KB8NNNC
+DESCRIPTION
+Capacitance:1uF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X5R
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+CL10A105KB8NNNC
+Designator
+C4
+Name
+1uF
+Device
+CL10A105KB8NNNC
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+gge10
+LCSC Part Name
+1uF ±10% 50V
+Supplier Part
+C15849
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10A105KB8NNNC
+Supplier Footprint
+0603
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL10A105KB8NNNC/16531.html
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+1uF
+Tolerance
+±10%
+Voltage Rating
+50V
+Temperature Coefficient
+X5R
+Description
+Capacitance:1uF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X5R
+
+*
+]
+[
+DESIGNATOR
+SW1
+FOOTPRINT
+SW-SMD_L4.0-W2.9-LS5.0
+PARTTYPE
+HX 3x4x2-2P-2.5N
+DESCRIPTION
+Circuit:SPST Actuator Style:Round Button Operating Force:2.5N Mounting Type:Surface Mount,Vertical Length:4mm Width:3mm Switch Height:2mm with Bracket:Without Bracket Contact Current:50mA Voltage Rating:12V Actuator/Cap Color:Black With Lamp:No IP Rating:
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+HX TS-1088-AR02016
+Designator
+SW1
+Device
+HX 3x4x2-2P-2.5N
+Unique ID
+gge48
+Name
+HX 3x4x2-2P-2.5N
+Reuse Block
+
+Group ID
+
+Channel ID
+
+LCSC Part Name
+4*3*2mm 立贴 轻触开关
+Supplier Part
+C36498961
+Manufacturer
+hanxia(韩下)
+Manufacturer Part
+HX 3x4x2-2P-2.5N
+Supplier Footprint
+SMD,3x4mm
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/HX%25203x4x2-2P-2.5N/38220903.html
+Supplier
+LCSC
+3D Model Title
+SW-SMD_L4.0-W2.9-H2-LS5.0
+Circuit
+SPST
+Actuator Style
+Round Button
+Operating Force
+2.5N
+Mounting Type
+Surface Mount,Vertical
+Length
+4mm
+Width
+3mm
+Switch Height
+2mm
+with Bracket
+Without Bracket
+Contact Current
+50mA
+Voltage Rating
+12V
+Actuator/Cap Color
+Black
+With Lamp
+No
+IP Rating
+-
+Termination Style
+SMD(SMT) Tab
+Life
+100,000 Cycles
+Operating Temperature
+-
+Description
+Circuit:SPST Actuator Style:Round Button Operating Force:2.5N Mounting Type:Surface Mount,Vertical Length:4mm Width:3mm Switch Height:2mm with Bracket:Without Bracket Contact Current:50mA Voltage Rating:12V Actuator/Cap Color:Black With Lamp:No IP Rating:
+
+*
+]
+[
+DESIGNATOR
+SW2
+FOOTPRINT
+SW-SMD_L4.0-W2.9-LS5.0
+PARTTYPE
+HX 3x4x2-2P-2.5N
+DESCRIPTION
+Circuit:SPST Actuator Style:Round Button Operating Force:2.5N Mounting Type:Surface Mount,Vertical Length:4mm Width:3mm Switch Height:2mm with Bracket:Without Bracket Contact Current:50mA Voltage Rating:12V Actuator/Cap Color:Black With Lamp:No IP Rating:
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+HX TS-1088-AR02016
+Designator
+SW2
+Device
+HX 3x4x2-2P-2.5N
+Name
+HX 3x4x2-2P-2.5N
+Unique ID
+gge49
+Reuse Block
+
+Group ID
+
+Channel ID
+
+LCSC Part Name
+4*3*2mm 立贴 轻触开关
+Supplier Part
+C36498961
+Manufacturer
+hanxia(韩下)
+Manufacturer Part
+HX 3x4x2-2P-2.5N
+Supplier Footprint
+SMD,3x4mm
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/HX%25203x4x2-2P-2.5N/38220903.html
+Supplier
+LCSC
+3D Model Title
+SW-SMD_L4.0-W2.9-H2-LS5.0
+Circuit
+SPST
+Actuator Style
+Round Button
+Operating Force
+2.5N
+Mounting Type
+Surface Mount,Vertical
+Length
+4mm
+Width
+3mm
+Switch Height
+2mm
+with Bracket
+Without Bracket
+Contact Current
+50mA
+Voltage Rating
+12V
+Actuator/Cap Color
+Black
+With Lamp
+No
+IP Rating
+-
+Termination Style
+SMD(SMT) Tab
+Life
+100,000 Cycles
+Operating Temperature
+-
+Description
+Circuit:SPST Actuator Style:Round Button Operating Force:2.5N Mounting Type:Surface Mount,Vertical Length:4mm Width:3mm Switch Height:2mm with Bracket:Without Bracket Contact Current:50mA Voltage Rating:12V Actuator/Cap Color:Black With Lamp:No IP Rating:
+
+*
+]
+[
+DESIGNATOR
+R5
+FOOTPRINT
+R0603
+PARTTYPE
+0603WAF220JT5E
+DESCRIPTION
+Type:Thick Film Resistors Resistance:22Ω Tolerance:±1% Tolerance:±1% Power(Watts): Overload Voltage (Max): Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature Range:-55℃~+155℃ Operating Temperature Range:-55℃~+155℃
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+0603WAF220JT5E
+Designator
+R5
+Device
+0603WAF220JT5E
+Name
+22Ω
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+gge3
+LCSC Part Name
+22Ω ±1% 100mW 厚膜电阻
+Supplier Part
+C23345
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0603WAF220JT5E
+Supplier Footprint
+0603
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf
+Supplier
+LCSC
+3D Model Title
+R0603
+Type
+Thick Film Resistors
+Value
+22Ω
+Tolerance
+±1%
+Power(Watts)
+
+Overload Voltage (Max)
+
+Temperature Coefficient
+±100ppm/℃
+Operating Temperature Range
+-55℃~+155℃
+Description
+Type:Thick Film Resistors Resistance:22Ω Tolerance:±1% Tolerance:±1% Power(Watts): Overload Voltage (Max): Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature Range:-55℃~+155℃ Operating Temperature Range:-55℃~+155℃
+
+*
+]
+[
+DESIGNATOR
+R22
+FOOTPRINT
+R0603
+PARTTYPE
+0603WAF220JT5E
+DESCRIPTION
+Type:Thick Film Resistors Resistance:22Ω Tolerance:±1% Tolerance:±1% Power(Watts): Overload Voltage (Max): Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature Range:-55℃~+155℃ Operating Temperature Range:-55℃~+155℃
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+0603WAF220JT5E
+Designator
+R22
+Device
+0603WAF220JT5E
+Name
+22Ω
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+gge4_1
+LCSC Part Name
+22Ω ±1% 100mW 厚膜电阻
+Supplier Part
+C23345
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0603WAF220JT5E
+Supplier Footprint
+0603
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf
+Supplier
+LCSC
+3D Model Title
+R0603
+Type
+Thick Film Resistors
+Value
+22Ω
+Tolerance
+±1%
+Power(Watts)
+
+Overload Voltage (Max)
+
+Temperature Coefficient
+±100ppm/℃
+Operating Temperature Range
+-55℃~+155℃
+Description
+Type:Thick Film Resistors Resistance:22Ω Tolerance:±1% Tolerance:±1% Power(Watts): Overload Voltage (Max): Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature Range:-55℃~+155℃ Operating Temperature Range:-55℃~+155℃
+
+*
+]
+[
+DESIGNATOR
+R24
+FOOTPRINT
+R0603
+PARTTYPE
+0603WAF5101T5E
+DESCRIPTION
+Type:Thick Film Resistor Resistance:5.1kΩ Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃ 
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+0603WAF5101T5E
+Designator
+R24
+Device
+0603WAF5101T5E
+Unique ID
+gge40
+Name
+5.1kΩ
+Reuse Block
+
+Group ID
+
+Channel ID
+
+LCSC Part Name
+5.1kΩ ±1% 100mW 厚膜电阻
+Supplier Part
+C23186
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0603WAF5101T5E
+Supplier Footprint
+0603
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/0603WAF5101T5E/23913.html
+Supplier
+LCSC
+3D Model Title
+R0603
+Type
+Thick Film Resistor
+Value
+5.1kΩ
+Tolerance
+±1%
+Power(Watts)
+100mW
+Voltage-Supply(Max)
+75V
+Temperature Coefficient
+±100ppm/℃
+Operating Temperature
+-55℃~+155℃
+Description
+Type:Thick Film Resistor Resistance:5.1kΩ Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃ 
+
+*
+]
+[
+DESIGNATOR
+R25
+FOOTPRINT
+R0603
+PARTTYPE
+0603WAF5101T5E
+DESCRIPTION
+Type:Thick Film Resistor Resistance:5.1kΩ Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃ 
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+0603WAF5101T5E
+Designator
+R25
+Device
+0603WAF5101T5E
+Unique ID
+gge41
+Name
+5.1kΩ
+Reuse Block
+
+Group ID
+
+Channel ID
+
+LCSC Part Name
+5.1kΩ ±1% 100mW 厚膜电阻
+Supplier Part
+C23186
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0603WAF5101T5E
+Supplier Footprint
+0603
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/0603WAF5101T5E/23913.html
+Supplier
+LCSC
+3D Model Title
+R0603
+Type
+Thick Film Resistor
+Value
+5.1kΩ
+Tolerance
+±1%
+Power(Watts)
+100mW
+Voltage-Supply(Max)
+75V
+Temperature Coefficient
+±100ppm/℃
+Operating Temperature
+-55℃~+155℃
+Description
+Type:Thick Film Resistor Resistance:5.1kΩ Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃ 
+
+*
+]
+[
+DESIGNATOR
+LED
+FOOTPRINT
+LED0805-RD_YELLOW
+PARTTYPE
+YLED0805Y
+DESCRIPTION
+Lamp Holder Type:- Illumination Color:Yellow Voltage - Forward(Vf):1.8V~2.4V Voltage - Forward(Vf):1.8V~2.4V Power(Watts):60mW Forward Current:20mA Wavelength - Dominant:584nm~596nm Wavelength - Dominant:584nm~596nm Peak Wavelength:598nm Peak Wavelength:5
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+YLED0805Y
+Designator
+LED
+Device
+YLED0805Y
+Unique ID
+gge52
+Name
+YLED0805Y
+Reuse Block
+
+Group ID
+
+Channel ID
+
+LCSC Part Name
+发光管
+Supplier Part
+C20608785
+Manufacturer
+YONGYUTAI(永裕泰)
+Manufacturer Part
+YLED0805Y
+Supplier Footprint
+0805
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/YLED0805Y/21958292.html
+Supplier
+LCSC
+3D Model Title
+LED0805-RD_YELLOW
+Lamp Holder Type
+-
+Illumination Color
+Yellow
+Voltage - Forward(Vf)
+1.8V~2.4V
+Power(Watts)
+60mW
+Forward Current
+20mA
+Wavelength - Dominant
+584nm~596nm
+Peak Wavelength
+598nm
+Diode Configuration
+Discrete Diode
+Lens Color
+Water Clear
+Color Temperature
+-
+Luminous Intensity
+210mcd
+Viewing Angle
+120°
+Mounting Style
+-
+Operating Temperature
+-40℃~+85℃
+Description
+Lamp Holder Type:- Illumination Color:Yellow Voltage - Forward(Vf):1.8V~2.4V Voltage - Forward(Vf):1.8V~2.4V Power(Watts):60mW Forward Current:20mA Wavelength - Dominant:584nm~596nm Wavelength - Dominant:584nm~596nm Peak Wavelength:598nm Peak Wavelength:5
+
+*
+]
+[
+DESIGNATOR
+USB
+FOOTPRINT
+USB-C-SMD_MC-311D
+PARTTYPE
+USB4105-GF-A-120
+DESCRIPTION
+Connector Type:Type-C Protocol Standard:USB 2.0 Gender:Female Mounting Type:- Number of Contacts:16P Number of Ports:1 Current Rating-Power:5A Voltage Rating:48V Connect-Disconnect Life:- Supplementary Features:- Center Height:- Length:- Detection color:B
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+USB4105-GF-A-120
+Designator
+USB
+Device
+USB4105-GF-A-120
+Unique ID
+gge53
+Name
+USB4105-GF-A-120
+Reuse Block
+
+Group ID
+
+Channel ID
+
+LCSC Part Name
+Type-C 母
+Supplier Part
+C5184243
+Manufacturer
+GCT
+Manufacturer Part
+USB4105-GF-A-120
+Supplier Footprint
+SMD
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/USB4105-GF-A-120/5849584.html
+Supplier
+LCSC
+3D Model Title
+USB-3.1-SMD_16P-L8.9-W7.3-H3.3-P0.5
+Connector Type
+Type-C
+Protocol Standard
+USB 2.0
+Gender
+Female
+Mounting Type
+-
+Number of Contacts
+16P
+Number of Ports
+1
+Current Rating-Power
+5A
+Voltage Rating
+48V
+Connect-Disconnect Life
+-
+Supplementary Features
+-
+Center Height
+-
+Length
+-
+Detection color
+Black
+Operating Temperature
+-40℃~+85℃
+Description
+Connector Type:Type-C Protocol Standard:USB 2.0 Gender:Female Mounting Type:- Number of Contacts:16P Number of Ports:1 Current Rating-Power:5A Voltage Rating:48V Connect-Disconnect Life:- Supplementary Features:- Center Height:- Length:- Detection color:B
+
+*
+]
+[
+DESIGNATOR
+H2
+FOOTPRINT
+HDR-TH_3P-P2.54-V-M
+PARTTYPE
+HDR-M_2.54_1x3P
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+PZ254V-11-03P_C2937625
+Designator
+H2
+Device
+HDR-M_2.54_1x3P
+Unique ID
+gge54
+Name
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Supplier Footprint
+Through
+3D Model Title
+HDR-TH_3P-P2.54-M-LI-1X3P
+Description
+
+
+*
+]
+[
+DESIGNATOR
+CN1
+FOOTPRINT
+CONN-TH_5P-P2.00_PH-5A
+PARTTYPE
+XY-B5B-PH-K-S
+DESCRIPTION
+Pins Structure:1x5P Pitch:2mm Mounting Type:Through Hole Reference Series:PH Number of Pins:5P Number of Rows:1 Number of PINs Per Row:5 Current Rating:2A Contact Material:Brass Contact Plating:Tin Operating Temperature:-25℃~+85℃ Operating Temperature:-25
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+XY-B5B-PH-K-S
+Designator
+CN1
+Device
+XY-B5B-PH-K-S
+Unique ID
+gge55
+Name
+XY-B5B-PH-K-S
+Reuse Block
+
+Group ID
+
+Channel ID
+
+LCSC Part Name
+1x5P 间距:2mm 直插 系列:PH
+Supplier Part
+C54582901
+Manufacturer
+XYECONN(辛译)
+Manufacturer Part
+XY-B5B-PH-K-S
+Supplier Footprint
+插件,P=2mm
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/XY-B5B-PH-K-S/57972446.html
+Supplier
+LCSC
+3D Model Title
+CONN-TH_PH2.00-LI-5P
+Pins Structure
+1x5P
+Pitch
+2mm
+Mounting Type
+Through Hole
+Reference Series
+PH
+Number of Pins
+5P
+Number of Rows
+1
+Number of PINs Per Row
+5
+Current Rating
+2A
+Contact Material
+Brass
+Contact Plating
+Tin
+Operating Temperature
+-25℃~+85℃
+Voltage Rating
+250V
+Plastic Material
+PA66
+Flame Retardant Rating
+UL94V-0
+Color
+White
+Z-Height of the Board
+6.05mm
+X-Length of Bottom Edge on Board (Spacing Line)
+12mm
+Y-Width of Bottom Edge on Board
+4.7mm
+Description
+Pins Structure:1x5P Pitch:2mm Mounting Type:Through Hole Reference Series:PH Number of Pins:5P Number of Rows:1 Number of PINs Per Row:5 Current Rating:2A Contact Material:Brass Contact Plating:Tin Operating Temperature:-25℃~+85℃ Operating Temperature:-25
+
+*
+]
+[
+DESIGNATOR
+Q2
+FOOTPRINT
+SOT-23_L2.9-W1.3-P0.95-LS2.4-BR
+PARTTYPE
+2N7002
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+2N7002
+Designator
+Q2
+Device
+2N7002
+Origin Footprint
+SOT-23_L2.9-W1.3-P0.95-LS2.4-BR
+Unique ID
+UNIQUEQ1_0
+Name
+2N7002
+Supplier
+LCSC
+Manufacturer
+Nexperia
+Manufacturer Part
+2N7002,215
+image
+//image.lceda.cn/szlcsc/C65189.jpg
+Supplier Part
+C65189
+Paste Type
+expand
+Contributor
+LCEDA_Lib
+spicePre
+Q
+spiceSymbolName
+2N7002
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Description
+
+
+*
+]
+[
+DESIGNATOR
+Q1
+FOOTPRINT
+SOT-23_L2.9-W1.3-P0.95-LS2.4-BR
+PARTTYPE
+2N7002
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+2N7002
+Designator
+Q1
+Device
+2N7002
+Origin Footprint
+SOT-23_L2.9-W1.3-P0.95-LS2.4-BR
+Unique ID
+UNIQUEQ1_1
+Name
+2N7002
+Supplier
+LCSC
+Manufacturer
+Nexperia
+Manufacturer Part
+2N7002,215
+image
+//image.lceda.cn/szlcsc/C65189.jpg
+Supplier Part
+C65189
+Paste Type
+expand
+Contributor
+LCEDA_Lib
+spicePre
+Q
+spiceSymbolName
+2N7002
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Description
+
+
+*
+]
+[
+DESIGNATOR
+R3
+FOOTPRINT
+R060310K
+PARTTYPE
+0603WAF1002T5E
+DESCRIPTION
+Type:Thick Film Resistor Resistance:10kΩ Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R3
+Symbol
+0603WAF1002T5E
+Device
+0603WAF1002T5E
+Name
+10kΩ
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+UNIQUER32_2
+LCSC Part Name
+厚膜电阻 10kΩ ±1% 100mW
+Supplier Part
+C25804
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0603WAF1002T5E
+Supplier Footprint
+0603
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/0603WAF1002T5E/26547.html
+Supplier
+LCSC
+3D Model Title
+R0603
+Type
+Thick Film Resistor
+Value
+10kΩ
+Tolerance
+±1%
+Power(Watts)
+100mW
+Voltage-Supply(Max)
+75V
+Temperature Coefficient
+±100ppm/℃
+Operating Temperature
+-55℃~+155℃
+Description
+Type:Thick Film Resistor Resistance:10kΩ Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃
+
+*
+]
+[
+DESIGNATOR
+L2
+FOOTPRINT
+IND-SMD_L4.0-W4.0_SRN4026-100M
+PARTTYPE
+SRN4026-4R7M
+DESCRIPTION
+Inductance:4.7uH Tolerance:±20% Tolerance:±20% Current Rating:1.4A Current - Saturation(Isat):1.4A DC Resistance(DCR):48mΩ Type:- 
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+4.7uH
+Designator
+L2
+Symbol
+SRN4026-4R7M
+Device
+SRN4026-4R7M
+Unique ID
+gge57
+Reuse Block
+
+Group ID
+
+Channel ID
+
+LCSC Part Name
+4.7uH ±20% 1.4A
+Supplier Part
+C2044372
+Manufacturer
+BOURNS
+Manufacturer Part
+SRN4026-4R7M
+Supplier Footprint
+SMD,4x4mm
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/SRN4026-4R7M/2135935.html
+Supplier
+LCSC
+Value
+4.7uH
+Tolerance
+±20%
+Current Rating
+1.4A
+Current - Saturation(Isat)
+1.4A
+DC Resistance(DCR)
+48mΩ
+Type
+-
+Description
+Inductance:4.7uH Tolerance:±20% Tolerance:±20% Current Rating:1.4A Current - Saturation(Isat):1.4A DC Resistance(DCR):48mΩ Type:- 
+
+*
+]
+[
+DESIGNATOR
+U1
+FOOTPRINT
+SOT-583-8_L2.1-W1.2-P0.50-LS1.6-BR
+PARTTYPE
+TPS62933DRLR
+DESCRIPTION
+Function:Step-down type Voltage - Supply:3.8V~30V Voltage - Supply:3.8V~30V Output Voltage:800mV~22V Output Voltage:800mV~22V Output Current:3A Frequency - Switching:2.2MHz Frequency - Switching:2.2MHz Operating Temperature:-40℃~+150℃@(TJ) Operating Tempe
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+TPS62933DRLR
+Designator
+U1
+Device
+TPS62933DRLR
+Unique ID
+gge58
+Name
+TPS62933DRLR
+Reuse Block
+
+Group ID
+
+Channel ID
+
+LCSC Part Name
+降压型 3A 3.8V~30V
+Supplier Part
+C3200405
+Manufacturer
+TI(德州仪器)
+Manufacturer Part
+TPS62933DRLR
+Supplier Footprint
+SOT-583
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://www.ti.com/cn/lit/ds/symlink/tps62933f.pdf
+Supplier
+LCSC
+3D Model Title
+SOT-583-8_L2.1-W1.2-P0.50-LS1.6-BR
+Function
+Step-down type
+Voltage - Supply
+3.8V~30V
+Output Voltage
+800mV~22V
+Output Current
+3A
+Frequency - Switching
+2.2MHz
+Operating Temperature
+-40℃~+150℃@(TJ)
+Synchronous Rectifier
+Yes
+Number of Outputs
+1
+Topology
+Buck
+Quiescent Current
+12uA
+Switch tube (built-in/external)
+Built-in
+Output Type
+Adjustable
+Features
+EMI optimization (spread spectrum)；Overcurrent Protection；Light load efficient mode；Operating status indication；Cycle-by-cycle current limiting
+Description
+Function:Step-down type Voltage - Supply:3.8V~30V Voltage - Supply:3.8V~30V Output Voltage:800mV~22V Output Voltage:800mV~22V Output Current:3A Frequency - Switching:2.2MHz Frequency - Switching:2.2MHz Operating Temperature:-40℃~+150℃@(TJ) Operating Tempe
+
+*
+]
+[
+DESIGNATOR
+C15
+FOOTPRINT
+C0805
+PARTTYPE
+GRM21BR61H106KE43L
+DESCRIPTION
+Capacitance:10uF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X5R
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+GRM21BR61H106KE43L
+Designator
+C15
+Device
+GRM21BR61H106KE43L
+Name
+10uF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+gge9_1
+LCSC Part Name
+10uF ±10% 50V
+Supplier Part
+C440198
+Manufacturer
+muRata(村田)
+Manufacturer Part
+GRM21BR61H106KE43L
+Supplier Footprint
+0805
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/GRM21BR61H106KE43L/439567.html
+Supplier
+LCSC
+3D Model Title
+C0805_L2.0-W1.3-H1.3
+Value
+10uF
+Tolerance
+±10%
+Voltage Rating
+50V
+Temperature Coefficient
+X5R
+Description
+Capacitance:10uF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X5R
+
+*
+]
+[
+DESIGNATOR
+C2
+FOOTPRINT
+C0603
+PARTTYPE
+0603B104K500NT_C30926
+DESCRIPTION
+Capacitance:100nF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+0603B104K500NT
+Designator
+C2
+Device
+0603B104K500NT_C30926
+Name
+100nF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+gge1_0
+LCSC Part Name
+100nF ±10% 50V
+Supplier Part
+C30926
+Manufacturer
+FH(风华)
+Manufacturer Part
+0603B104K500NT
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/0603B104K500NT/31683.html
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+100nF
+Tolerance
+±10%
+Voltage Rating
+50V
+Temperature Coefficient
+X7R
+Description
+Capacitance:100nF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R
+
+*
+]
+[
+DESIGNATOR
+C3
+FOOTPRINT
+C0603
+PARTTYPE
+0603B104K500NT_C30926
+DESCRIPTION
+Capacitance:100nF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+0603B104K500NT
+Designator
+C3
+Device
+0603B104K500NT_C30926
+Name
+100nF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+gge1_1
+LCSC Part Name
+100nF ±10% 50V
+Supplier Part
+C30926
+Manufacturer
+FH(风华)
+Manufacturer Part
+0603B104K500NT
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/0603B104K500NT/31683.html
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+100nF
+Tolerance
+±10%
+Voltage Rating
+50V
+Temperature Coefficient
+X7R
+Description
+Capacitance:100nF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R
+
+*
+]
+[
+DESIGNATOR
+C5
+FOOTPRINT
+C0603
+PARTTYPE
+CC0603KRX7R9BB333
+DESCRIPTION
+Capacitance:33nF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R 
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+CC0603KRX7R9BB333
+Designator
+C5
+Supplier
+LCSC
+Manufacturer
+YAGEO(国巨)
+Manufacturer Part
+CC0603KRX7R9BB333
+Value
+33nF
+Supplier Part
+C106856
+JLCPCB Part Class
+Extended Part
+Device
+CC0603KRX7R9BB333
+Unique ID
+gge59
+Name
+33nF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+LCSC Part Name
+33nF ±10% 50V
+Supplier Footprint
+0603
+Datasheet
+https://item.szlcsc.com/datasheet/CC0603KRX7R9BB333/108072.html
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Tolerance
+±10%
+Voltage Rating
+50V
+Temperature Coefficient
+X7R
+Description
+Capacitance:33nF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R 
+
+*
+]
+[
+DESIGNATOR
+R6
+FOOTPRINT
+R0603
+PARTTYPE
+0603WAF3162T5E
+DESCRIPTION
+Type:Thick Film Resistor Resistance:31.6kΩ Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃ 
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+0603WAF3162T5E
+Designator
+R6
+Supplier
+LCSC
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0603WAF3162T5E
+Supplier Part
+C25967
+Value
+31.6kΩ
+JLCPCB Part Class
+Extended Part
+Device
+0603WAF3162T5E
+Unique ID
+gge60
+Name
+31.6kΩ
+Reuse Block
+
+Group ID
+
+Channel ID
+
+LCSC Part Name
+厚膜电阻 31.6kΩ ±1%
+Supplier Footprint
+0603
+Datasheet
+https://item.szlcsc.com/datasheet/0603WAF3162T5E/26710.html
+3D Model Title
+R0603
+Type
+Thick Film Resistor
+Tolerance
+±1%
+Power(Watts)
+100mW
+Voltage-Supply(Max)
+75V
+Temperature Coefficient
+±100ppm/℃
+Operating Temperature
+-55℃~+155℃
+Description
+Type:Thick Film Resistor Resistance:31.6kΩ Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃ 
+
+*
+]
+[
+DESIGNATOR
+R7
+FOOTPRINT
+R060310K
+PARTTYPE
+0603WAF1002T5E
+DESCRIPTION
+Type:Thick Film Resistor Resistance:10kΩ Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R7
+Symbol
+0603WAF1002T5E
+Device
+0603WAF1002T5E
+Name
+10kΩ
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+UNIQUER32_4
+LCSC Part Name
+厚膜电阻 10kΩ ±1% 100mW
+Supplier Part
+C25804
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0603WAF1002T5E
+Supplier Footprint
+0603
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/0603WAF1002T5E/26547.html
+Supplier
+LCSC
+3D Model Title
+R0603
+Type
+Thick Film Resistor
+Value
+10kΩ
+Tolerance
+±1%
+Power(Watts)
+100mW
+Voltage-Supply(Max)
+75V
+Temperature Coefficient
+±100ppm/℃
+Operating Temperature
+-55℃~+155℃
+Description
+Type:Thick Film Resistor Resistance:10kΩ Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃
+
+*
+]
+[
+DESIGNATOR
+C6
+FOOTPRINT
+C1206
+PARTTYPE
+TMK316BBJ226ML-T
+DESCRIPTION
+Capacitance: Tolerance:±20% Tolerance:±20% Voltage Rating: Temperature Coefficient: 
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+TMK316BBJ226ML-T
+Designator
+C6
+Device
+TMK316BBJ226ML-T
+Unique ID
+gge61
+Name
+22uF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+LCSC Part Name
+MSAST31LBB5226MTNA01 22uF ±20% 25V
+Supplier Part
+C386093
+Manufacturer
+TAIYO YUDEN(太诱)
+Manufacturer Part
+TMK316BBJ226ML-T
+Supplier Footprint
+1206
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://atta.szlcsc.com/upload/public/pdf/source/20241223/782AB8D041D419832DDB8DFF99CE3525.pdf
+Supplier
+LCSC
+3D Model Title
+C1206_L3.2-W1.6-H1.3
+Value
+22uF
+Tolerance
+±20%
+Voltage Rating
+
+Temperature Coefficient
+
+Description
+Capacitance: Tolerance:±20% Tolerance:±20% Voltage Rating: Temperature Coefficient: 
+
+*
+]
+[
+DESIGNATOR
+C7
+FOOTPRINT
+C1206
+PARTTYPE
+TMK316BBJ226ML-T
+DESCRIPTION
+Capacitance: Tolerance:±20% Tolerance:±20% Voltage Rating: Temperature Coefficient: 
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+TMK316BBJ226ML-T
+Designator
+C7
+Device
+TMK316BBJ226ML-T
+Unique ID
+gge62
+Name
+22uF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+LCSC Part Name
+MSAST31LBB5226MTNA01 22uF ±20% 25V
+Supplier Part
+C386093
+Manufacturer
+TAIYO YUDEN(太诱)
+Manufacturer Part
+TMK316BBJ226ML-T
+Supplier Footprint
+1206
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://atta.szlcsc.com/upload/public/pdf/source/20241223/782AB8D041D419832DDB8DFF99CE3525.pdf
+Supplier
+LCSC
+3D Model Title
+C1206_L3.2-W1.6-H1.3
+Value
+22uF
+Tolerance
+±20%
+Voltage Rating
+
+Temperature Coefficient
+
+Description
+Capacitance: Tolerance:±20% Tolerance:±20% Voltage Rating: Temperature Coefficient: 
+
+*
+]
+[
+DESIGNATOR
+R8
+FOOTPRINT
+R060310K
+PARTTYPE
+0603WAF1002T5E
+DESCRIPTION
+Type:Thick Film Resistor Resistance:10kΩ Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R8
+Symbol
+0603WAF1002T5E
+Device
+0603WAF1002T5E
+Name
+10kΩ
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Unique ID
+UNIQUER32_3
+LCSC Part Name
+厚膜电阻 10kΩ ±1% 100mW
+Supplier Part
+C25804
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0603WAF1002T5E
+Supplier Footprint
+0603
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/0603WAF1002T5E/26547.html
+Supplier
+LCSC
+3D Model Title
+R0603
+Type
+Thick Film Resistor
+Value
+10kΩ
+Tolerance
+±1%
+Power(Watts)
+100mW
+Voltage-Supply(Max)
+75V
+Temperature Coefficient
+±100ppm/℃
+Operating Temperature
+-55℃~+155℃
+Description
+Type:Thick Film Resistor Resistance:10kΩ Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃
+
+*
+]
+[
+DESIGNATOR
+R4
+FOOTPRINT
+R0603
+PARTTYPE
+0603WAF1003T5E
+DESCRIPTION
+Type:Thick Film Resistor Resistance:100kΩ Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃ 
+Component Kind
+Standard
+Unique ID
+gge63
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+100kΩ
+Designator
+R4
+Symbol
+0603WAF1003T5E
+Device
+0603WAF1003T5E
+LCSC Part Name
+厚膜电阻 100kΩ ±1% 100mW
+Supplier Part
+C25803
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0603WAF1003T5E
+Supplier Footprint
+0603
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/0603WAF1003T5E/26546.html
+Supplier
+LCSC
+3D Model Title
+R0603
+Type
+Thick Film Resistor
+Value
+100kΩ
+Tolerance
+±1%
+Power(Watts)
+100mW
+Voltage-Supply(Max)
+75V
+Temperature Coefficient
+±100ppm/℃
+Operating Temperature
+-55℃~+155℃
+Description
+Type:Thick Film Resistor Resistance:100kΩ Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃ 
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R9
+FOOTPRINT
+R0603
+PARTTYPE
+0603WAF1003T5E
+DESCRIPTION
+Type:Thick Film Resistor Resistance:100kΩ Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃ 
+Component Kind
+Standard
+Unique ID
+gge64
+Add into BOM
+yes
+Convert to PCB
+yes
+Name
+100kΩ
+Designator
+R9
+Symbol
+0603WAF1003T5E
+Device
+0603WAF1003T5E
+LCSC Part Name
+厚膜电阻 100kΩ ±1% 100mW
+Supplier Part
+C25803
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0603WAF1003T5E
+Supplier Footprint
+0603
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/0603WAF1003T5E/26546.html
+Supplier
+LCSC
+3D Model Title
+R0603
+Type
+Thick Film Resistor
+Value
+100kΩ
+Tolerance
+±1%
+Power(Watts)
+100mW
+Voltage-Supply(Max)
+75V
+Temperature Coefficient
+±100ppm/℃
+Operating Temperature
+-55℃~+155℃
+Description
+Type:Thick Film Resistor Resistance:100kΩ Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃ 
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+(
+GND 
+U3-53 ESP32-H2-MINI-1-N4-GND Passive 
+U3-52 ESP32-H2-MINI-1-N4-GND Passive 
+U3-51 ESP32-H2-MINI-1-N4-GND Passive 
+U3-50 ESP32-H2-MINI-1-N4-GND Passive 
+U3-49 ESP32-H2-MINI-1-N4-GND Passive 
+U3-48 ESP32-H2-MINI-1-N4-GND Passive 
+U3-47 ESP32-H2-MINI-1-N4-GND Passive 
+U3-46 ESP32-H2-MINI-1-N4-GND Passive 
+U3-45 ESP32-H2-MINI-1-N4-GND Passive 
+U3-44 ESP32-H2-MINI-1-N4-GND Passive 
+U3-43 ESP32-H2-MINI-1-N4-GND Passive 
+U3-42 ESP32-H2-MINI-1-N4-GND Passive 
+U3-41 ESP32-H2-MINI-1-N4-GND Passive 
+U3-40 ESP32-H2-MINI-1-N4-GND Passive 
+U3-39 ESP32-H2-MINI-1-N4-GND Passive 
+U3-38 ESP32-H2-MINI-1-N4-GND Passive 
+U3-37 ESP32-H2-MINI-1-N4-GND Passive 
+U3-36 ESP32-H2-MINI-1-N4-GND Passive 
+U3-14 ESP32-H2-MINI-1-N4-GND Passive 
+U3-11 ESP32-H2-MINI-1-N4-GND Passive 
+U3-2 ESP32-H2-MINI-1-N4-GND Passive 
+U3-1 ESP32-H2-MINI-1-N4-GND Passive 
+C1-2 0603B104K500NT_C30926-2 Input   
+C4-2 CL10A105KB8NNNC-2 Passive 
+SW1-1 HX 3x4x2-2P-2.5N-1 Passive 
+SW2-1 HX 3x4x2-2P-2.5N-1 Passive 
+R24-2 0603WAF5101T5E-2 Input   
+R25-1 0603WAF5101T5E-1 Input   
+LED-1 YLED0805Y-K Passive 
+USB-B1-A12 USB4105-GF-A-120-GND Passive 
+USB-2 USB4105-GF-A-120-EH Passive 
+USB-1 USB4105-GF-A-120-EH Passive 
+USB-A1-B12 USB4105-GF-A-120-GND Passive 
+USB-3 USB4105-GF-A-120-EH Passive 
+USB-4 USB4105-GF-A-120-EH Passive 
+CN1-3 XY-B5B-PH-K-S-3 Passive 
+Q2-2 2N7002-S Passive 
+Q1-2 2N7002-S Passive 
+U1-4 TPS62933DRLR-GND Passive 
+C15-1 GRM21BR61H106KE43L-1 Passive 
+C2-1 0603B104K500NT_C30926-1 Input   
+C5-1 CC0603KRX7R9BB333-1 Input   
+R7-1 0603WAF1002T5E-1 Input   
+C6-1 TMK316BBJ226ML-T-1 Passive 
+C7-1 TMK316BBJ226ML-T-1 Passive 
+R4-1 0603WAF1003T5E-1 Input   
+R9-1 0603WAF1003T5E-1 Input   
+)
+(
+GPIO27 
+U3-27 ESP32-H2-MINI-1-N4-IO27 Passive 
+R22-2 0603WAF220JT5E-2 Input   
+)
+(
+GPIO26 
+U3-26 ESP32-H2-MINI-1-N4-IO26 Passive 
+R5-2 0603WAF220JT5E-2 Input   
+)
+(
+$2N12405 
+U3-24 ESP32-H2-MINI-1-N4-IO22 Passive 
+R21-2 RC0603FR-071KL-2 Input   
+)
+(
+GPIO9 
+U3-23 ESP32-H2-MINI-1-N4-IO9 Passive 
+R2-1 0603WAF1002T5E-1 Input   
+SW1-2 HX 3x4x2-2P-2.5N-2 Passive 
+)
+(
+GPIO8 
+U3-22 ESP32-H2-MINI-1-N4-IO8 Passive 
+R20-1 0603WAF1002T5E-1 Input   
+)
+(
+GPIO5 
+U3-19 ESP32-H2-MINI-1-N4-IO5 Passive 
+Q2-3 2N7002-D Passive 
+R8-1 0603WAF1002T5E-1 Input   
+)
+(
+GPIO4 
+U3-18 ESP32-H2-MINI-1-N4-IO4 Passive 
+Q1-1 2N7002-G Passive 
+R9-2 0603WAF1003T5E-2 Input   
+)
+(
+RESET 
+U3-8 ESP32-H2-MINI-1-N4-EN Passive 
+R1-1 0603WAF1002T5E-1 Input   
+C4-1 CL10A105KB8NNNC-1 Passive 
+SW2-2 HX 3x4x2-2P-2.5N-2 Passive 
+)
+(
++3V3 
+U3-3 ESP32-H2-MINI-1-N4-3V3 Passive 
+R1-2 0603WAF1002T5E-2 Input   
+R2-2 0603WAF1002T5E-2 Input   
+C1-1 0603B104K500NT_C30926-1 Input   
+R20-2 0603WAF1002T5E-2 Input   
+L2-2 SRN4026-4R7M-2 Passive 
+R6-1 0603WAF3162T5E-1 Input   
+C6-2 TMK316BBJ226ML-T-2 Passive 
+C7-2 TMK316BBJ226ML-T-2 Passive 
+R8-2 0603WAF1002T5E-2 Input   
+)
+(
+$2N11674 
+R21-1 RC0603FR-071KL-1 Input   
+LED-2 YLED0805Y-A Passive 
+)
+(
+DN 
+R5-1 0603WAF220JT5E-1 Input   
+USB-B7 USB4105-GF-A-120-Dn2 Passive 
+USB-A7 USB4105-GF-A-120-Dn1 Passive 
+)
+(
+DP 
+R22-1 0603WAF220JT5E-1 Input   
+USB-B6 USB4105-GF-A-120-Dp2 Passive 
+USB-A6 USB4105-GF-A-120-Dp1 Passive 
+)
+(
+$2N12445 
+R24-1 0603WAF5101T5E-1 Input   
+USB-A5 USB4105-GF-A-120-CC1 Passive 
+)
+(
+$2N12446 
+R25-2 0603WAF5101T5E-2 Input   
+USB-B5 USB4105-GF-A-120-CC2 Passive 
+)
+(
+VBUS 
+USB-B4-A9 USB4105-GF-A-120-VBUS Passive 
+USB-A4-B9 USB4105-GF-A-120-VBUS Passive 
+H2-3 HDR-M_2.54_1x3P-3 Passive 
+)
+(
++12V 
+H2-1 HDR-M_2.54_1x3P-1 Passive 
+CN1-5 XY-B5B-PH-K-S-5 Passive 
+)
+(
+$2N12488 
+H2-2 HDR-M_2.54_1x3P-2 Passive 
+U1-3 TPS62933DRLR-VIN Passive 
+C15-2 GRM21BR61H106KE43L-2 Passive 
+C2-2 0603B104K500NT_C30926-2 Input   
+)
+(
+$2N12475 
+CN1-1 XY-B5B-PH-K-S-1 Passive 
+R3-2 0603WAF1002T5E-2 Input   
+)
+(
+$2N12470 
+CN1-2 XY-B5B-PH-K-S-2 Passive 
+Q1-3 2N7002-D Passive 
+R3-1 0603WAF1002T5E-1 Input   
+)
+(
+$2N12469 
+CN1-4 XY-B5B-PH-K-S-4 Passive 
+Q2-1 2N7002-G Passive 
+R4-2 0603WAF1003T5E-2 Input   
+)
+(
+$2N12496 
+L2-1 SRN4026-4R7M-1 Passive 
+U1-5 TPS62933DRLR-SW Passive 
+C3-1 0603B104K500NT_C30926-1 Input   
+)
+(
+$2N12492 
+U1-8 TPS62933DRLR-FB Passive 
+R6-2 0603WAF3162T5E-2 Input   
+R7-2 0603WAF1002T5E-2 Input   
+)
+(
+$2N12491 
+U1-7 TPS62933DRLR-SS Passive 
+C5-2 CC0603KRX7R9BB333-2 Input   
+)
+(
+$2N12489 
+U1-6 TPS62933DRLR-BST Passive 
+C3-2 0603B104K500NT_C30926-2 Input   
+)
