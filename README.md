@@ -294,5 +294,8 @@ Notes:
 
 ## License
 
-MIT — see [LICENSE](LICENSE). The protocol knowledge comes from the projects linked
-above (Faikout, esphome-daikin-cnwired: GPL-3.0); no code from them is included.
+- Firmware, Home Assistant quirk and tools: MIT — see [LICENSE](LICENSE).
+- Hardware (`hardware/`: schematic, PCB): CERN-OHL-P-2.0 — see [hardware/LICENSE](hardware/LICENSE).
+
+The protocol knowledge comes from the projects linked above (Faikout, esphome-daikin-cnwired:
+GPL-3.0); no code from them is included.
