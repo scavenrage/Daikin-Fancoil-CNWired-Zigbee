@@ -13,6 +13,10 @@
 
 #pragma once
 
+/* Versione (Basic 0x4000): stringa ZCL, primo byte = lunghezza.
+ * Tenere uguale a PROJECT_VER in firmware/CMakeLists.txt. */
+#define FW_SW_BUILD_ID           "\x06""v1.0.1"
+
 /* ------------------------------------------------------------------ */
 /*  CN_WIR                                                             */
 /* ------------------------------------------------------------------ */

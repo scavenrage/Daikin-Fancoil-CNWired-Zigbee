@@ -23,6 +23,7 @@
 #include "esp_log.h"
 #include "esp_partition.h"
 #include "esp_sleep.h"
+#include "esp_timer.h"
 #include "esp_zigbee_core.h"
 #include "esp_zigbee_cluster.h"
 #include "ha/esp_zigbee_ha_standard.h"
@@ -80,6 +81,10 @@ static const char *TAG = "zigbee";
 #define BACNET_UNIT_DEGREES_CELSIUS  62
 #define BACNET_UNIT_NO_UNITS         95
 
+/* Cluster diagnostico privato su EP1 */
+#define DIAG_CLUSTER_ID    0xFF11
+#define DIAG_ATTR_UPTIME   0x0000   /* U32, secondi dall'avvio */
+
 /* NVS: modalita' di risposta (EP8) */
 #define NVS_NAMESPACE   "fancoil"
 #define NVS_KEY_ECHO    "echo"
@@ -102,7 +107,7 @@ bool zigbee_is_ready(void)
  * cn_wired.c non chiama MAI API
  * Zigbee, scrive solo valore + flag "dirty". zb_attr_sync_cb gira nel task
  * Zigbee ogni secondo e spedisce i valori cambiati (set_attribute_val +
- * report one-shot al coordinator, tranne On/Off), ma solo dopo che
+ * report one-shot al coordinator), ma solo dopo che
  * setup_reporting() ha configurato reporting e binding verso il coordinator.
  */
 typedef enum {
@@ -247,6 +252,9 @@ static void mark_all_dirty(void)
     }
 }
 
+/* Report singolo verso il coordinator (0x0000, endpoint 1 di ZHA). Serve per TUTTI i valori:
+ * in esp-zigbee-lib 2.0.5 i report automatici si fermano dopo 2^31 ms di uptime (24,8 giorni)
+ * e ripartono solo con un riavvio. Questo comando non usa quel timer. */
 static void report_to_coordinator(uint8_t ep, uint16_t cluster, uint16_t attr)
 {
     esp_zb_zcl_report_attr_cmd_t rep = {0};
@@ -257,8 +265,27 @@ static void report_to_coordinator(uint8_t ep, uint16_t cluster, uint16_t attr)
     rep.clusterID    = cluster;
     rep.attributeID  = attr;
     rep.direction    = ESP_ZB_ZCL_CMD_DIRECTION_TO_CLI;
-    esp_zb_zcl_report_attr_cmd_req(&rep);
+    rep.manuf_code   = ESP_ZB_ZCL_ATTR_NON_MANUFACTURER_SPECIFIC;
+    esp_err_t err = esp_zb_zcl_report_attr_cmd_req(&rep);
+    if (err != ESP_OK) {
+        ESP_LOGW(TAG, "EP%d: report cluster 0x%04x attr 0x%04x fallito: %s",
+                 ep, cluster, attr, esp_err_to_name(err));
+        return;
+    }
     s_reports_sent++;
+}
+
+static uint32_t uptime_s(void)
+{
+    return (uint32_t)(esp_timer_get_time() / 1000000);
+}
+
+static void report_uptime(void)
+{
+    uint32_t v = uptime_s();
+    esp_zb_zcl_set_attribute_val(EP_POWER, DIAG_CLUSTER_ID, ESP_ZB_ZCL_CLUSTER_SERVER_ROLE,
+                                 DIAG_ATTR_UPTIME, &v, false);
+    report_to_coordinator(EP_POWER, DIAG_CLUSTER_ID, DIAG_ATTR_UPTIME);
 }
 
 static void push_dirty(void)
@@ -292,9 +319,7 @@ static void push_dirty(void)
                      m->ep, (double)m->value, st);
         }
         if (s_reporting_ready) {
-            if (m->kind != K_ONOFF) {
-                report_to_coordinator(m->ep, m->cluster, m->attr);
-            }
+            report_to_coordinator(m->ep, m->cluster, m->attr);
             m->dirty = false;
         }
     }
@@ -385,6 +410,7 @@ static esp_zb_attribute_list_t *create_basic_cluster(void)
     esp_zb_attribute_list_t *c = esp_zb_basic_cluster_create(&cfg);
     esp_zb_basic_cluster_add_attr(c, ESP_ZB_ZCL_ATTR_BASIC_MANUFACTURER_NAME_ID, ESP_MANUFACTURER_NAME);
     esp_zb_basic_cluster_add_attr(c, ESP_ZB_ZCL_ATTR_BASIC_MODEL_IDENTIFIER_ID,  ESP_MODEL_IDENTIFIER);
+    esp_zb_basic_cluster_add_attr(c, ESP_ZB_ZCL_ATTR_BASIC_SW_BUILD_ID,          FW_SW_BUILD_ID);
     return c;
 }
 
@@ -422,6 +448,25 @@ static void add_opt_attr(esp_err_t (*add)(esp_zb_attribute_list_t *, uint16_t, v
     }
 }
 
+/* Cluster diagnostico: uptime. Lo invia il firmware a ogni keepalive riuscito (report_uptime):
+ * il reporting di ZHA non va configurato su questo attributo. */
+static void add_diag_cluster(esp_zb_cluster_list_t *cl)
+{
+    static uint32_t s_uptime_val;
+    esp_zb_attribute_list_t *d = esp_zb_zcl_attr_list_create(DIAG_CLUSTER_ID);
+    if (d == NULL) {
+        ESP_LOGE(TAG, "creazione cluster 0x%04x fallita", DIAG_CLUSTER_ID);
+        return;
+    }
+    s_uptime_val = uptime_s();
+    esp_err_t err = esp_zb_custom_cluster_add_custom_attr(d, DIAG_ATTR_UPTIME, ESP_ZB_ZCL_ATTR_TYPE_U32,
+        ESP_ZB_ZCL_ATTR_ACCESS_READ_ONLY | ESP_ZB_ZCL_ATTR_ACCESS_REPORTING, &s_uptime_val);
+    if (err != ESP_OK) {
+        ESP_LOGW(TAG, "attributo uptime non aggiunto: %s", esp_err_to_name(err));
+    }
+    esp_zb_cluster_list_add_custom_cluster(cl, d, ESP_ZB_ZCL_CLUSTER_SERVER_ROLE);
+}
+
 /* On/Off (solo SERVER: niente "Opening") */
 static void add_onoff_endpoint(esp_zb_ep_list_t *ep_list, uint8_t ep, bool initial_on, const char *what)
 {
@@ -429,6 +474,9 @@ static void add_onoff_endpoint(esp_zb_ep_list_t *ep_list, uint8_t ep, bool initi
     esp_zb_on_off_cluster_cfg_t oo = { .on_off = initial_on ? 1 : 0 };
     esp_zb_cluster_list_add_on_off_cluster(cl,
         esp_zb_on_off_cluster_create(&oo), ESP_ZB_ZCL_CLUSTER_SERVER_ROLE);
+    if (ep == EP_POWER) {
+        add_diag_cluster(cl);
+    }
     register_ep(ep_list, cl, ep, ESP_ZB_HA_ON_OFF_OUTPUT_DEVICE_ID, what);
 }
 
@@ -786,6 +834,7 @@ static void coordinator_ping_result(esp_zb_zdp_status_t zdo_status,
 
         /* Ogni keepalive riuscito (5 min): reinvia tutto, HA resta allineato. */
         mark_all_dirty();
+        report_uptime();
 
         esp_zb_scheduler_alarm(coordinator_ping_cb, 0, COORDINATOR_PING_TICK_MS);
     } else {

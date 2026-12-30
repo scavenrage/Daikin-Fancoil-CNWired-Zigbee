@@ -6,10 +6,32 @@ qui si danno i nomi agli interruttori On/Off e alla temperatura ambiente.
 Scritto per zha-quirks 2.4.1 (QuirkBuilder).
 """
 
+from typing import Final
+
+import zigpy.types as t
 from zigpy.zcl.clusters.general import BinaryInput, OnOff
 from zigpy.zcl.clusters.measurement import TemperatureMeasurement
+from zigpy.zcl.foundation import BaseAttributeDefs, ZCLAttributeDef
 
-from zhaquirks.builder import EntityType, QuirkBuilder
+from zhaquirks.builder import EntityType, QuirkBuilder, SensorDeviceClass, UnitOfTime
+from zhaquirks.clusters import CustomCluster
+
+
+class FancoilDiag(CustomCluster):
+    """Cluster diagnostico privato (EP1)."""
+
+    cluster_id: t.uint16_t = 0xFF11
+    name: str = "Fancoil Diag"
+    ep_attribute: str = "fancoil_diag"
+
+    class AttributeDefs(BaseAttributeDefs):
+        """Attribute definitions."""
+
+        # is_manufacturer_specific=False: sul firmware l'attributo e' registrato senza
+        # codice costruttore, e zigpy per i cluster 0xFC00+ lo aggiungerebbe ai frame.
+        uptime_s: Final = ZCLAttributeDef(
+            id=0x0000, type=t.uint32_t, access="rp", is_manufacturer_specific=False
+        )
 
 
 def _name(builder, endpoint_id, cluster_id, key, name, primary=False, enabled=True, category=None):
@@ -30,6 +52,7 @@ def _name(builder, endpoint_id, cluster_id, key, name, primary=False, enabled=Tr
 builder = (
     QuirkBuilder("Scavenrage", "FancoilCNWired")
     .applies_to("Handmade!", "FancoilCNWired")
+    .replaces(FancoilDiag)
 )
 
 # Comandi del fan coil (lo stato arriva solo dalla conferma dell'unità).
@@ -55,5 +78,17 @@ builder = _name(builder, 20, OnOff.cluster_id, "ble_update", "BLE")
 builder = _name(builder, 21, OnOff.cluster_id, "programming_mode", "PROG")
 builder = _name(builder, 22, OnOff.cluster_id, "zigbee_factory_reset", "RESCRED")
 builder = _name(builder, 23, OnOff.cluster_id, "ble_log", "LOG")
+
+# Secondi dall'avvio: il firmware lo invia da solo ogni 5 minuti, quindi niente reporting_config.
+builder = builder.sensor(
+    attribute_name=FancoilDiag.AttributeDefs.uptime_s.name,
+    cluster_id=FancoilDiag.cluster_id,
+    endpoint_id=1,
+    entity_type=EntityType.DIAGNOSTIC,
+    device_class=SensorDeviceClass.DURATION,
+    unit=UnitOfTime.SECONDS,
+    translation_key="uptime",
+    fallback_name="Uptime",
+)
 
 builder.add_to_registry()

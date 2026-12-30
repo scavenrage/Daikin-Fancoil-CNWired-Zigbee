@@ -17,7 +17,7 @@ from its own 12 V: see [Tested](#tested).
 | `firmware/` | ESP-IDF project (ESP32-H2): CN_WIRED driver (RMT) + Zigbee router |
 | `binaries/` | Ready-to-flash firmware (see [Flashing without ESP-IDF](#flashing-without-esp-idf)) |
 | `hardware/` | EasyEDA Pro schematic and PCB (`.epro2`), images, netlist |
-| `ha/` | ZHA quirk (`fancoil_quirk.py`): entity names |
+| `ha/` | ZHA quirk (`fancoil_quirk.py`): entity names, uptime sensor |
 | `tools/` | Web Bluetooth pages: firmware update and live log over BLE |
 | `docs/` | Protocol description (`PROTOCOL.md`) |
 
@@ -138,10 +138,12 @@ and on the FWT-GT variant found by
 ## Zigbee endpoints (ZHA)
 
 Manufacturer `Scavenrage`, model `FancoilCNWired`, router, joins on any channel (11–26).
+The firmware version is in the Basic cluster, attribute `0x4000` (`sw_build_id`).
 
 | EP | Cluster | Home Assistant | Values |
 |---|---|---|---|
 | 1 | On/Off | Accensione (power) | |
+| 1 | Private `0xFF11`, attribute `0x0000` | Uptime (diagnostic sensor, needs the quirk) | seconds since boot, sent every 5 minutes |
 | 2 | Analog Output | Number "Set-point" | 16–30 °C, step 1 |
 | 3 | Analog Output | Number "Modo" | 1 cool, 2 heat, 3 fan only, 4 dry |
 | 4 | Analog Output | Number "Ventola" | 1 auto, 2 low, 3 medium, 4 high, 5 quiet, 6 turbo |
@@ -160,6 +162,9 @@ Manufacturer `Scavenrage`, model `FancoilCNWired`, router, joins on any channel 
   state coming from the bus is ignored until the command is confirmed, cancelled (change from
   the IR remote) or given up (`CNW_CMD_MAX_SENDS` sends or `CNW_CMD_TIMEOUT_MS`); then HA gets
   the real state.
+- The firmware sends every value to the coordinator itself, on each change and again every
+  5 minutes. It does not rely on the automatic attribute reports of the Zigbee stack: in
+  esp-zigbee-lib 2.0.5 they stop after 24.8 days of uptime (2^31 ms).
 - Out-of-range or non-integer numbers are ignored and the entity goes back to the real value.
 - A mode the remote does not offer (auto, `0x08`) is not exposed: if the unit reports it, the
   Number "Modo" keeps its last value and the log shows it.
@@ -188,7 +193,8 @@ address 0xFFFF after steering.
 
 ### ZHA quirk
 
-`ha/fancoil_quirk.py` names the switches, the room temperature and the maintenance switches.
+`ha/fancoil_quirk.py` names the switches, the room temperature and the maintenance switches,
+and adds the Uptime sensor.
 It also matches devices flashed with older firmware, which report the manufacturer
 `Handmade!` until they are paired again.
 Copy it into your custom quirks folder (`zha: custom_quirks_path:` in `configuration.yaml`)
@@ -232,7 +238,7 @@ Status line on the serial console every 30 s: frames received, commands sent/con
 
 ## Flashing without ESP-IDF
 
-The `binaries/` folder contains the firmware built with ESP-IDF 5.5.6 and esp-zigbee-lib 2.0.5,
+The `binaries/` folder contains the firmware **v1.0.1**, built with ESP-IDF 5.5.6 and esp-zigbee-lib 2.0.5,
 flashed through the board's USB-C connector (ESP32-H2 native USB, no USB-serial adapter needed).
 Checksums are in `binaries/SHA256SUMS.txt`.
 
@@ -291,6 +297,17 @@ Notes:
   speed back.
 - In **reply mode B** status frames come about every 2.5 s instead of every second and the room
   temperature reports become continuous.
+
+## Changelog
+
+**v1.0.1**
+
+- **Fix:** after 24.8 days of uptime Home Assistant no longer received the changes of power,
+  swing and sleep (e.g. from the IR remote) until the board was restarted. These values are now
+  sent explicitly by the firmware, like all the others.
+- **New:** firmware version in the Basic cluster and Uptime diagnostic sensor (update the quirk too).
+
+**v1.0.0** — first release.
 
 ## License
 
